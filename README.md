@@ -1,4 +1,4 @@
-## hola bien venidos a mis repositorios
+## hola bienvenidos a mis repositorios
 
 <!--
 **juasagredo-svg/juasagredo-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
